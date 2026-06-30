@@ -193,3 +193,4 @@ terraform.rc
 
 .data
 uv.lock
+models
